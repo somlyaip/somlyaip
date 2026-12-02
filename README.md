@@ -22,11 +22,11 @@ At work, we're building a distributed, on-premise agentic product with RAG and M
 **Data**
 - Spring Data JPA / Hibernate optimisation
 - SQL-first lately: SQLAlchemy Core (with Alembic migrations) and Drizzle's SQL-like query builder instead of ORMs
-- PostgreSQL, MySQL, Microsoft SQL Server
+- PostgreSQL, Microsoft SQL Server
 
 **DevOps**
 - Docker, Kubernetes, AWS, Azure
-- CI/CD: GitLab, GitHub Actions, TeamCity
+- CI/CD: GitLab, GitHub Actions
 
 **AI & tooling**
 - RAG, MCP, agentic coding, LLM evaluation
