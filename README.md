@@ -17,7 +17,7 @@ At work, we're building a distributed, on-premise agentic product with RAG and M
 - Java / Spring Boot, Node.js / NestJS, Python / FastAPI
 
 **Frontend**
-- React / Next.js (preferred), Angular, TypeScript
+- React / Next.js (preferred), Angular, TypeScript, Tailwind CSS
 
 **Data**
 - Spring Data JPA / Hibernate optimisation
